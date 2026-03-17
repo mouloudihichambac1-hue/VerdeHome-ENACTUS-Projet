@@ -1,6 +1,6 @@
 Démo du prototype:https://drive.google.com/file/d/1zy7WTnar9DFeZpfRb6zffnC0Ax5WY_RK/view?usp=drive_link
 
-🌿 VerdeHome - Prototype Frontend  VerdeHome est une solution technologique innovante née d'un constat simple : 66 % des foyers marocains possèdent des plantes d'intérieur, mais 60 % d'entre eux finissent par les perdre faute de connaissances adaptées. En tant qu'équipe projet au sein d'Enactus INPT, nous concevons cette plateforme pour transformer la frustration des "plant parents" novices en une expérience de jardinage réussie et simplifiée. 
+🌿 VerdeHome - Prototype Frontend  VerdeHome est une solution technologique innovante née d'un constat simple : 66 % des foyers marocains possèdent des plantes d'intérieur, mais 60 % d'entre eux finissent par les perdre faute de connaissances adaptées. En tant qu'équipe projet au sein d'Enactus INPT, nous concevons cette solution pour transformer la frustration des "plant parents" novices en une expérience de jardinage réussie et simplifiée. 
 
 🚀 Concept du Projet:
 
