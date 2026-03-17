@@ -1,0 +1,5 @@
+{
+  "name": "Verde Home",
+  "description": "Diagnostic botanique instantané et ordonnances personnalisées pour soigner vos plantes d'intérieur.",
+  "requestFramePermissions": ["camera"]
+}
